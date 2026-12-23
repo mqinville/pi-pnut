@@ -1,0 +1,29 @@
+{
+  "defaultProvider": "anthropic",
+  "defaultModel": "claude-opus-5-5",
+  "packages": [
+    "npm:pi-web-access",
+    "git:github.com/mqinville/pi-rex-subagents",
+    "git:github.com/mqinville/pi-omp-chatbox",
+    "git:github.com/mqinville/pi-peanut-header",
+    "git:github.com/amosblomqvist/pi-dictate"
+  ],
+  "steeringMode": "one-at-a-time",
+  "terminal": {
+    "showTerminalProgress": true
+  },
+  "transport": "auto",
+  "sessionShareDestination": "gist",
+  "markdown": {
+    "mermaid": "streaming"
+  },
+  "collapseChangelog": true,
+  "notices": {
+    "cacheMisses": true,
+    "cacheWarming": true,
+    "compactionCosts": true,
+    "reasoningDrops": true
+  },
+  "fullscreenScrollbar": "always",
+  "fullscreenWheelScrollLines": "auto"
+}
